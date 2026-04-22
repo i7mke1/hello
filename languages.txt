@@ -1,1 +1,7 @@
-java
+programming languages:
+python
+javascript
+c++
+
+foreign languages:
+french
